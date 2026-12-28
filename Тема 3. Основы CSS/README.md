@@ -1,0 +1,4 @@
+Задание 1
+![Задание 1](../../images/Osnovy-css-task-1.png)
+Задание 2
+![Задание 2](../../images/Osnovy-css-task-2.png)
