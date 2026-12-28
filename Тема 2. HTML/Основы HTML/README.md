@@ -1,1 +1,1 @@
-![Задание](images/Osnovy-html-task-1.png)
+![Задание](../../images/Osnovy-html-task-1.png)
