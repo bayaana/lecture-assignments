@@ -1,23 +1,44 @@
 .content {
+    margin: 0.5% auto;
+    text-align: center;
+    width: 60%;
+    background-color: lightblue;
+    overflow: hidden;
+}
+
+.content-big {
+    width: 90%;
     background-color: lightblue;
     margin: 0 auto;
     text-align: center;
-    width: 70%;
     overflow: hidden;
+    padding: 0.5%;
 }
 
 .image {
     float: left;
-    width: 48%;
+    width: 49%;
     height: 200px;
     background-color: lightgray;
+    margin: 0.5%;
 }
 
-.article {
+.article-1 {
     float: left;
-    background-color: lightgray;
+    width: 66.66%;
+    height: 400px;
 }
 
 .item {
+    width: 98%;
+    height: 24%;
+    margin-bottom: 1%;
+    background-color: lightgray;
+}
 
+.article-2 {
+    float: right;
+    width: 33.33%;
+    height: 400px;
+    background-color: lightgray;
 }
