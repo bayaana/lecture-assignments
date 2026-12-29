@@ -2,3 +2,5 @@
 ![Задание 1](../../images/Osnovy-css-task-1.png)
 Задание 2
 ![Задание 2](../../images/Osnovy-css-task-2.png)
+Задание 3
+![Задание 2](../../images/lec_3_task_3.png)

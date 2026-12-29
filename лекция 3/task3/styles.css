@@ -1,0 +1,11 @@
+.product-banner {
+    padding: 20px 35px;
+    margin-bottom: 30px;
+    background-color: #1e1e24 url(../../images/gorillz-banner.jpg) no-repeat right;
+    border: 2px dashed #4a5568;
+}
+
+.status-badge {
+    border-left: 3px solid #10b981;
+    border-right: 3px solid #10b981;
+}
