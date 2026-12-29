@@ -1,0 +1,24 @@
+.news {
+    background-color: #2b3540;
+    color: white;
+    padding: 20px;
+}
+
+.block-left {
+    float: left;
+    background-color: blue;
+    width: 170px;
+    height: 130px;
+}
+
+.block-right {
+    float: right;
+    background-color: red;
+    width: 150px;
+    height: 130px;
+}
+
+.block-full {
+    clear: both;
+    background-color: #3b4652;
+}
