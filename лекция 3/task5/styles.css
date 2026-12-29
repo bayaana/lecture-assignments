@@ -1,0 +1,23 @@
+.content {
+    background-color: lightblue;
+    margin: 0 auto;
+    text-align: center;
+    width: 70%;
+    overflow: hidden;
+}
+
+.image {
+    float: left;
+    width: 48%;
+    height: 200px;
+    background-color: lightgray;
+}
+
+.article {
+    float: left;
+    background-color: lightgray;
+}
+
+.item {
+
+}
