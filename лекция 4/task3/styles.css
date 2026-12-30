@@ -1,0 +1,5 @@
+div.main > :first-child,
+div.main > ol > li:nth-child(2) > a,
+div.main > :last-child > a {
+    color: green;
+}
